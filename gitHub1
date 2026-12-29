@@ -36,5 +36,17 @@ git push
 7. git checkout main
 git pull
 cat player-menu.txt
+8. touch setting.txt
+vi setting.txt
+git add setting.txt
+git commit -m "normal-dif"
+ git log
+git pull
+cat setting.txt
+vi setting.txt
+git add setting.txt
+git commit -m "terminal"
+git log
+git push
 
 
