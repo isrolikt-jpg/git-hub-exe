@@ -27,4 +27,14 @@ git push --set-upstream origin feature/player-menu.txt
 git checkout main
 5. git pull
 cat game.txt
+6. git checkout feature/player-menu.txt
+vi player-menu.txt
+git add player-menu.txt
+git commit -m "a-long-text"
+git log
+git push
+7. git checkout main
+git pull
+cat player-menu.txt
+
 
